@@ -47,13 +47,28 @@ python scanner.py 192.168.0.0/24 --portas 22,80,443
 python scanner.py 192.168.0.1 --sem-ping
 ```
 
-> Use apenas na sua própria rede ou com autorização.
+> ⚠️ Use apenas na sua própria rede ou com autorização.
+
+### 3. Analisador de Wi-Fi (`wifi_analyzer.py`) — Windows
+
+- Lista as redes próximas com SSID, BSSID, sinal (% e dBm aproximado), canal,
+  banda (2,4/5 GHz), padrão (802.11n/ac/ax) e tipo de segurança.
+- Mostra a ocupação de cada canal e sugere o canal de 2,4 GHz menos
+  congestionado entre os não sobrepostos (1, 6 e 11).
+- Alerta sobre redes abertas (sem criptografia).
+- Exporta para CSV.
+
+```bash
+python wifi_analyzer.py
+python wifi_analyzer.py --csv redes.csv
+```
 
 ## Conceitos aplicados
 
 - Endereçamento IPv4, CIDR, máscaras e sub-redes (VLSM)
 - Camada 3 (ICMP) e camada 4 (TCP, portas, handshake)
 - DNS e resolução reversa
+- Wi-Fi (IEEE 802.11): bandas, canais e sobreposição, intensidade de sinal (dBm), segurança (WPA2/WPA3)
 - Programação concorrente com `ThreadPoolExecutor`
 
 ## Próximos passos
