@@ -47,7 +47,7 @@ python scanner.py 192.168.0.0/24 --portas 22,80,443
 python scanner.py 192.168.0.1 --sem-ping
 ```
 
-> ⚠️ Use apenas na sua própria rede ou com autorização.
+> Use apenas na sua própria rede ou com autorização.
 
 ## Conceitos aplicados
 
